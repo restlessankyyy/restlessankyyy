@@ -5,7 +5,7 @@
 **Lead Cloud Architect | AI & Multi-Cloud Platforms | Enterprise Multi-Cloud Engineer**
 
 [![Website](https://img.shields.io/badge/Website-ankitraj.cloud-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ankitraj.cloud)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit%20Raj-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-raj/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit%20Raj-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-ankit/)
 [![GitHub](https://img.shields.io/badge/GitHub-RESTLESSANKYYY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/restlessankyyy)
 [![Email](https://img.shields.io/badge/Email-rajankit749@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajankit749@gmail.com)
 
