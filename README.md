@@ -60,7 +60,7 @@ Cloud & AI Tech Executive with 10+ years driving enterprise-scale distributed sy
 
 <br/>
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=restlessankyyy&theme=nord&hide_border=true&bg_color=1f2937&line=0e75b6&title_color=fff)](https://github.com/restlessankyyy)
+[![GitHub Activity Graph](./assets/activity-graph.svg)](https://github.com/restlessankyyy)
 
 </div>
 
